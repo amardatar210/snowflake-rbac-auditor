@@ -6,7 +6,7 @@ A free, open-source, **100% read-only** Streamlit in Snowflake (SiS) app that vi
 
 ## ✨ Features
 
-* **🕸️ Visual Role Hierarchy Graph:** Maps `Child Role → Parent Role` inheritance using Graphviz, with a **Hide System Roles** toggle to filter out `ACCOUNTADMIN`, `SYSADMIN`, `SECURITYADMIN`, `USERADMIN`, `ORGADMIN`, `PUBLIC`, and `SNOWFLAKE`.
+* **🕸️ Visual Role Hierarchy Graph:** Maps `Child Role → Parent Role` inheritance as an interactive diagram, with a **Hide System Roles** toggle to filter out `ACCOUNTADMIN`, `SYSADMIN`, `SECURITYADMIN`, `USERADMIN`, `ORGADMIN`, `PUBLIC`, and `SNOWFLAKE`.
 * **💥 Blast-Radius Simulator:** Select any role to immediately see all upstream roles it inherits, all downstream roles that inherit it, and every user impacted if you revoke or modify it.
 * **🔍 Reverse Object Lookup ("Who Can Access This Object?"):** Pick any Table, View, Schema, or Database to see every role and user with direct or inherited access.
 * **🧹 Orphaned & Unused Roles:** Flags custom roles with zero assigned users (direct or indirect) and drafts reviewable `DROP ROLE` SQL.
@@ -19,8 +19,7 @@ A free, open-source, **100% read-only** Streamlit in Snowflake (SiS) app that vi
 1. Open **Snowsight** and navigate to **Projects → Streamlit → + Streamlit App**.
 2. Name your app (e.g., `RBAC_AUDITOR`), select any database/schema, and choose an **X-Small** warehouse (`AUTO_SUSPEND = 60` recommended).
 3. Replace the default boilerplate code with the contents of **`streamlit_rbac_auditor.py`**.
-4. In the **Packages** dropdown at the top of the editor, search for and add **`graphviz`**.
-5. Click **Run**.
+4. Click **Run** — no extra packages required.
 
 ---
 
