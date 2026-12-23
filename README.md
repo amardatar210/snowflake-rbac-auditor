@@ -17,9 +17,10 @@ A free, open-source, **100% read-only** Streamlit in Snowflake (SiS) app that vi
 ## 🚀 60-Second Setup (Snowsight)
 
 1. Open **Snowsight** and navigate to **Projects → Streamlit → + Streamlit App**.
-2. Name your app (e.g., `RBAC_AUDITOR`), select any database/schema, and choose an **X-Small** warehouse (`AUTO_SUSPEND = 60` recommended).
-3. Replace the default boilerplate code with the contents of **`streamlit_rbac_auditor.py`**.
-4. Click **Run** — no extra packages required.
+2. Name your app (e.g., `RBAC_AUDITOR`) and select any database/schema you have write access to.
+3. Choose your runtime — either **Warehouse** (`X-Small` with `AUTO_SUSPEND = 60` recommended for lowest overhead) or **Compute Pool** (Container Runtime). Both work out of the box.
+4. Replace the default boilerplate code with the contents of **`streamlit_rbac_auditor.py`**.
+5. Click **Run** — no extra packages required.
 
 ---
 
